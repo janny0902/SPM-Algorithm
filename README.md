@@ -28,10 +28,6 @@ python spm_core.py
 python spm_ema_analyzer.py
 ```
 
-## 기여 방법
-
-1. 이슈를 등록하거나 Pull Request를 통해 기여할 수 있습니다.
-2. 코드 스타일 및 문서화에 신경써 주세요.
 
 ## 라이선스
 
